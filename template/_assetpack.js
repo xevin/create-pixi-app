@@ -1,9 +1,11 @@
 import { pixiPipes } from "@assetpack/core/pixi"
+import { fontSubset } from "./scripts/assetpack-font-subset.mjs"
 
 export default {
   entry: './_raw_assets',
   output: './assets',
   pipes: [
+    fontSubset({ locales: ["ru", "en"] }),
     ...pixiPipes({
       // manifest: {
       //   trimExtensions: true

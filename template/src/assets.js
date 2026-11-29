@@ -3,7 +3,7 @@ import { capitalizeFirstLetter } from "./utils"
 import SoundManager from "./core/sound_manager"
 
 // Шрифты
-import robotoFont from "../assets/fonts/Roboto-VariableFont.ttf"
+import robotoFont from "../assets/fonts/Roboto-VariableFont.woff2"
 
 // Изображения
 import background from "../assets/images/bg.webp"

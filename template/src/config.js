@@ -1,7 +1,7 @@
 import { TextStyle } from "pixi.js"
 
 TextStyle.defaultTextStyle.fill = "#FFFFFF"
-TextStyle.defaultTextStyle.fontFamily = "Roboto"
+TextStyle.defaultTextStyle.fontFamily = "PTSans"
 TextStyle.defaultTextStyle.align = "center"
 
 export default {

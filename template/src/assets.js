@@ -3,7 +3,8 @@ import { capitalizeFirstLetter } from "./utils"
 import SoundManager from "./core/sound_manager"
 
 // Шрифты
-import robotoFont from "../assets/fonts/Roboto-VariableFont.woff2"
+import ptSansFont from "../assets/fonts/PTSans-Regular.woff2"
+
 
 // Изображения
 import background from "../assets/images/bg.webp"
@@ -20,7 +21,7 @@ import clickSound from "../assets/audio/glass_006.mp3?inline"
 
 const FONTS = {
   // <fontFamily>: <base64>
-  roboto: robotoFont,
+  ptSans: ptSansFont
 }
 
 // для загрузки SVG через Assets.load(), его надо преобразовывать в Base64
